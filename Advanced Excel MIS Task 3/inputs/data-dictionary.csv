@@ -1,0 +1,7 @@
+field,example,meaning_or_unit
+record_id,RECORD-0001,Synthetic identifier; preserve as text
+date,2026-01-01,ISO date/time
+team,Operations,Team; fictional practice value
+target,67,Target; fictional practice value
+actual,121,Actual; fictional practice value
+cost,26,Cost; fictional practice value
