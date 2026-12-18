@@ -1,0 +1,7 @@
+record_id,date,team,target,actual,cost,batch_label
+RECORD-0161,2026-06-01,Operations,100,120,20,Synthetic June refresh — not in practice-data.csv
+RECORD-0162,2026-06-02,Sales,80,70,15,Synthetic June refresh — not in practice-data.csv
+RECORD-0163,2026-06-03,Support,90,95,18,Synthetic June refresh — not in practice-data.csv
+RECORD-0164,2026-06-04,Operations,110,100,22,Synthetic June refresh — not in practice-data.csv
+RECORD-0165,2026-06-05,Sales,75,90,16,Synthetic June refresh — not in practice-data.csv
+RECORD-0166,2026-06-06,Support,60,60,12,Synthetic June refresh — not in practice-data.csv
